@@ -1,0 +1,23 @@
+{
+  "compilerOptions": {
+    "target": "es2020",                        // Modern JS features
+    "module": "commonjs",                      // Node.js module system
+    "lib": ["es2020"],                         // Use latest JS library types
+    "outDir": "dist",                          // Output directory for compiled JS
+    "rootDir": "src",                          // Root directory of source files
+    "esModuleInterop": true,                   // Allow default imports from CommonJS
+    "moduleResolution": "node",                // Node.js module resolution
+    "resolveJsonModule": true,                 // Import JSON files as modules
+    "forceConsistentCasingInFileNames": true,  // Enforce file name casing
+    "strict": true,                            // Enable all strict type-checking
+    "noImplicitAny": true,                     // Disallow implicit 'any' types
+    "noUnusedLocals": true,                    // Warn on unused locals
+    "noUnusedParameters": true,                // Warn on unused parameters
+    "noFallthroughCasesInSwitch": true,        // Prevent fallthrough in switch
+    "skipLibCheck": true,                      // Skip type checking of declaration files
+    "allowJs": false,                          // Disallow JS files in compilation
+    "declaration": true                        // Generate .d.ts files
+  },
+  "include": ["src"],
+  "exclude": ["node_modules", "dist", "**/*.test.ts"]
+}
